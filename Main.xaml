@@ -1,0 +1,290 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:av="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>DocumentFormat.OpenXml.Office2010.ExcelAc</x:String>
+      <x:String>DocumentFormat.OpenXml</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>DocumentFormat.OpenXml</AssemblyReference>
+      <AssemblyReference>DocumentFormat.OpenXml.Framework</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.AsyncEnumerable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>UiPath.NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <StateMachine DisplayName="Low-Stock Reorder State Machine" InitialState="{x:Reference __ReferenceID0}">
+    <StateMachine.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="dtStock" />
+      <Variable x:TypeArguments="scg:List(sd:DataRow)" Name="lowRows" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dtResult" />
+      <Variable x:TypeArguments="sd:DataRow" Name="currentRow" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="currentIndex" />
+      <Variable x:TypeArguments="x:Boolean" Default="False" Name="fileOk" />
+      <Variable x:TypeArguments="x:Double" Name="orderQty" />
+      <Variable x:TypeArguments="x:Double" Name="cost" />
+      <Variable x:TypeArguments="x:String" Name="status" />
+    </StateMachine.Variables>
+
+    <State x:Name="__ReferenceID0" DisplayName="Init">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <av:Point x:Key="ShapeLocation">60,120</av:Point>
+          <av:Size x:Key="ShapeSize">110,60</av:Size>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <State.Entry>
+        <Sequence DisplayName="Start run and find low products">
+          <ui:InvokeCode DisplayName="Create dtResult table" Language="VBNet" Code="dtResult = New DataTable(&quot;Reorder&quot;)&#xA;dtResult.Columns.Add(&quot;SKU&quot;, GetType(String))&#xA;dtResult.Columns.Add(&quot;Product&quot;, GetType(String))&#xA;dtResult.Columns.Add(&quot;Order Qty&quot;, GetType(Double))&#xA;dtResult.Columns.Add(&quot;Cost&quot;, GetType(Double))&#xA;dtResult.Columns.Add(&quot;Status&quot;, GetType(String))">
+            <ui:InvokeCode.Arguments>
+              <InOutArgument x:TypeArguments="sd:DataTable" x:Key="dtResult">[dtResult]</InOutArgument>
+            </ui:InvokeCode.Arguments>
+          </ui:InvokeCode>
+          <TryCatch DisplayName="Try read stock file">
+            <TryCatch.Try>
+              <Sequence DisplayName="Read stock and filter">
+                <ueab:ExcelApplicationCard DisplayName="Use Excel File (Stock.xlsx)" ResizeWindow="None" WorkbookPath="Data\Stock.xlsx">
+              <ueab:ExcelApplicationCard.Body>
+                <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do">
+                    <ueab:ReadRangeX DisplayName="Read Range (Stock)" Range="[Excel.Sheet(&quot;Stock&quot;).Range(&quot;A1&quot;)]" SaveTo="[dtStock]" />
+                    <Assign DisplayName="Assign lowRows (LINQ)">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="scg:List(sd:DataRow)">[lowRows]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="scg:List(sd:DataRow)">[dtStock.AsEnumerable().Where(Function(r) CDbl(r("Qty")) &lt;= CDbl(r("ReorderLevel"))).ToList()]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelApplicationCard.Body>
+            </ueab:ExcelApplicationCard>
+                <ui:LogMessage DisplayName="Log read and low counts" Level="Info" Message="[&quot;Read &quot; &amp; dtStock.Rows.Count &amp; &quot; products, &quot; &amp; lowRows.Count &amp; &quot; are low&quot;]" />
+                <Assign DisplayName="Set fileOk = True">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:Boolean">[fileOk]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:Boolean">[True]</InArgument>
+                  </Assign.Value>
+                </Assign>
+              </Sequence>
+            </TryCatch.Try>
+            <TryCatch.Catches>
+              <Catch x:TypeArguments="s:Exception">
+                <ActivityAction x:TypeArguments="s:Exception">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                  </ActivityAction.Argument>
+                  <ui:LogMessage DisplayName="Log stock file error" Level="Error" Message="[&quot;Could not read stock file: &quot; &amp; exception.Message]" />
+                </ActivityAction>
+              </Catch>
+            </TryCatch.Catches>
+          </TryCatch>
+        </Sequence>
+      </State.Entry>
+      <State.Transitions>
+        <Transition DisplayName="File not read" To="{x:Reference __ReferenceID3}">
+          <Transition.Condition>[Not fileOk]</Transition.Condition>
+        </Transition>
+        <Transition DisplayName="File read" To="{x:Reference __ReferenceID1}">
+          <Transition.Condition>[fileOk]</Transition.Condition>
+        </Transition>
+      </State.Transitions>
+    </State>
+
+    <State x:Name="__ReferenceID1" DisplayName="Get Next Product">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <av:Point x:Key="ShapeLocation">330,120</av:Point>
+          <av:Size x:Key="ShapeSize">130,60</av:Size>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <State.Entry>
+        <If DisplayName="If there is a next product" Condition="[currentIndex &lt; lowRows.Count]">
+          <If.Then>
+            <Assign DisplayName="Set currentRow">
+              <Assign.To>
+                <OutArgument x:TypeArguments="sd:DataRow">[currentRow]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="sd:DataRow">[lowRows(currentIndex)]</InArgument>
+              </Assign.Value>
+            </Assign>
+          </If.Then>
+        </If>
+      </State.Entry>
+      <State.Transitions>
+        <Transition DisplayName="More products" To="{x:Reference __ReferenceID2}">
+          <Transition.Condition>[currentIndex &lt; lowRows.Count]</Transition.Condition>
+        </Transition>
+        <Transition DisplayName="No more products" To="{x:Reference __ReferenceID3}">
+          <Transition.Condition>[currentIndex &gt;= lowRows.Count]</Transition.Condition>
+        </Transition>
+      </State.Transitions>
+    </State>
+
+    <State x:Name="__ReferenceID2" DisplayName="Process Product">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <av:Point x:Key="ShapeLocation">330,300</av:Point>
+          <av:Size x:Key="ShapeSize">130,60</av:Size>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <State.Entry>
+        <Sequence DisplayName="Handle one product">
+          <ui:InvokeWorkflowFile DisplayName="Invoke DecideOrder" WorkflowFileName="DecideOrder.xaml">
+            <ui:InvokeWorkflowFile.Arguments>
+              <InArgument x:TypeArguments="x:Double" x:Key="in_Qty">[CDbl(currentRow("Qty"))]</InArgument>
+              <InArgument x:TypeArguments="x:Double" x:Key="in_ReorderLevel">[CDbl(currentRow("ReorderLevel"))]</InArgument>
+              <InArgument x:TypeArguments="x:Double" x:Key="in_UnitCost">[CDbl(currentRow("UnitCost"))]</InArgument>
+              <OutArgument x:TypeArguments="x:Double" x:Key="out_OrderQty">[orderQty]</OutArgument>
+              <OutArgument x:TypeArguments="x:Double" x:Key="out_Cost">[cost]</OutArgument>
+              <OutArgument x:TypeArguments="x:String" x:Key="out_Status">[status]</OutArgument>
+            </ui:InvokeWorkflowFile.Arguments>
+          </ui:InvokeWorkflowFile>
+          <ui:AddDataRow DisplayName="Add result row" DataTable="[dtResult]" ArrayRow="[New Object() {currentRow(&quot;SKU&quot;).ToString(), currentRow(&quot;Product&quot;).ToString(), orderQty, cost, status}]" />
+          <ui:LogMessage DisplayName="Log product handled" Level="Info" Message="[&quot;Handled &quot; &amp; currentRow(&quot;SKU&quot;).ToString() &amp; &quot;: order &quot; &amp; orderQty &amp; &quot;, cost &quot; &amp; cost &amp; &quot;, &quot; &amp; status]" />
+          <Assign DisplayName="Move to next product">
+            <Assign.To>
+              <OutArgument x:TypeArguments="x:Int32">[currentIndex]</OutArgument>
+            </Assign.To>
+            <Assign.Value>
+              <InArgument x:TypeArguments="x:Int32">[currentIndex + 1]</InArgument>
+            </Assign.Value>
+          </Assign>
+        </Sequence>
+      </State.Entry>
+      <State.Transitions>
+        <Transition DisplayName="Product done" To="{x:Reference __ReferenceID1}">
+          <Transition.Condition>[True]</Transition.Condition>
+        </Transition>
+      </State.Transitions>
+    </State>
+
+    <State x:Name="__ReferenceID3" DisplayName="Final State" IsFinal="True">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <av:Point x:Key="ShapeLocation">600,120</av:Point>
+          <av:Size x:Key="ShapeSize">110,60</av:Size>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <State.Entry>
+        <Sequence DisplayName="Finish the run">
+          <If DisplayName="If there are results to deliver" Condition="[fileOk AndAlso dtResult.Rows.Count &gt; 0]">
+            <If.Then>
+              <Sequence DisplayName="Deliver result">
+                <Assign DisplayName="Sort results by Cost (most expensive first)">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="sd:DataTable">[dtResult]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="sd:DataTable">[dtResult.AsEnumerable().OrderByDescending(Function(r) CDbl(r("Cost"))).CopyToDataTable()]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <ui:InvokeWorkflowFile DisplayName="Invoke WriteReorderList" WorkflowFileName="WriteReorderList.xaml">
+                  <ui:InvokeWorkflowFile.Arguments>
+                    <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dtResult">[dtResult]</InArgument>
+                  </ui:InvokeWorkflowFile.Arguments>
+                </ui:InvokeWorkflowFile>
+                <ui:LogMessage DisplayName="Log summary" Level="Info" Message="[dtResult.Rows.Count &amp; &quot; low products · Ordered total &quot; &amp; dtResult.AsEnumerable().Where(Function(r) r(&quot;Status&quot;).ToString = &quot;Ordered&quot;).Sum(Function(r) CDbl(r(&quot;Cost&quot;))).ToString(&quot;N2&quot;, System.Globalization.CultureInfo.InvariantCulture) &amp; &quot; EGP · &quot; &amp; dtResult.AsEnumerable().Count(Function(r) r(&quot;Status&quot;).ToString = &quot;Needs approval&quot;).ToString &amp; &quot; need approval&quot;]" />
+              </Sequence>
+            </If.Then>
+          </If>
+          <ui:LogMessage DisplayName="Log run finished" Level="Info" Message="Run finished" />
+        </Sequence>
+      </State.Entry>
+    </State>
+  </StateMachine>
+</Activity>
